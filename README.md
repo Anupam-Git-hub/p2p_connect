@@ -1,8 +1,8 @@
 # P2P Room
-
+Using different AI models Like Claude, GPT-6, Gemini, and primarily Gemini 4 Hydrogen(At AI studio). I have created this.
 A single-file, browser-based peer-to-peer (P2P) web app for video/voice calls, chat, file sharing, live location maps, and Tic-Tac-Toe — **no accounts, no installs, and no message database**.
 
-> **Live demo:** `https://anupam-git-hub.github.io/<repo-name>/p2p-room.html`  
+> **Live demo:** `https://anupam-git-hub.github.io/p2p_connect/`  
 > *(Use HTTPS for camera, microphone, live location, and encrypted connection modes.)*
 
 ---
@@ -13,7 +13,7 @@ A single-file, browser-based peer-to-peer (P2P) web app for video/voice calls, c
 - **Chat & file sharing:** Shared room and private 1-to-1 messages, voice notes with preview, and direct file transfers up to **16 MB**.
 - **Consent-first live map:** Optional live GPS sharing with adjustable update intervals (10s to 10 min) and multiple map layers (Satellite, Hybrid, Street, OpenStreetMap, Topo).
 - **Built-in game:** Tic-Tac-Toe (Classic & Infinity) — play with a peer (with live spectating), against a bot, or locally.
-- **Single-file app:** Everything is bundled into one self-contained `p2p-room.html` file with light and dark mode.
+- **Single-file app:** Everything is bundled into one self-contained `index.html` file with light and dark mode.
 
 ---
 
@@ -49,6 +49,6 @@ Signaling only introduces the devices before the direct P2P link starts. Pick on
 
 ## Hosting Your Own Copy
 
-1. Upload `p2p-room.html` directly to a GitHub repository *(avoid copying and pasting the raw minified text)*.
+1. Upload `index.html` directly to a GitHub repository *(avoid copying and pasting the raw minified text)*.
 2. Enable **GitHub Pages** in your repository **Settings → Pages**.
 3. Open the published HTTPS link, enter a display name, pick a connection method, and join or share a room.
